@@ -1,0 +1,41 @@
+CREATE TABLE CryptoMarkets (
+    coin_id TEXT PRIMARY KEY NOT NULL,
+    symbol TEXT NOT NULL,
+    name TEXT NOT NULL,
+    image_url TEXT NOT NULL,
+    current_price REAL NOT NULL,
+    market_cap REAL NOT NULL,
+    market_cap_rank INTEGER NOT NULL,
+    total_volume REAL NOT NULL,
+    high_24h REAL NOT NULL,
+    low_24h REAL NOT NULL,
+    price_change_24h REAL NOT NULL,
+    price_change_percentage_24h REAL NOT NULL,
+    price_change_percentage_1h REAL,
+    last_updated TEXT NOT NULL,
+    cached_at INTEGER NOT NULL
+);
+
+insertOrReplace:
+INSERT OR REPLACE INTO CryptoMarkets(
+    coin_id, symbol, name, image_url, current_price,
+    market_cap, market_cap_rank, total_volume, high_24h, low_24h,
+    price_change_24h, price_change_percentage_24h, price_change_percentage_1h,
+    last_updated, cached_at
+)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+selectAll:
+SELECT * FROM CryptoMarkets ORDER BY market_cap_rank ASC;
+
+selectByCoinId:
+SELECT * FROM CryptoMarkets WHERE coin_id = ?;
+
+deleteAll:
+DELETE FROM CryptoMarkets;
+
+getCachedTime:
+SELECT MIN(cached_at) FROM CryptoMarkets;
+
+getCount:
+SELECT COUNT(*) FROM CryptoMarkets;

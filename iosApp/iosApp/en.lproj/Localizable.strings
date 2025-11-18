@@ -1,0 +1,55 @@
+/* Settings */
+"settings" = "Settings";
+"settings_appearance" = "Appearance";
+"settings_language" = "Language";
+"settings_theme" = "Theme";
+"settings_theme_description" = "Choose your preferred theme";
+"settings_language_description" = "Choose your preferred language";
+
+/* Theme Options */
+"theme_light" = "Light";
+"theme_dark" = "Dark";
+"theme_system" = "System Default";
+
+/* Language Options */
+"language_english" = "English";
+"language_indonesian" = "Bahasa Indonesia";
+"language_japanese" = "日本語";
+
+/* Home Screen */
+"home_amount" = "Amount";
+"home_amount_placeholder" = "0.00";
+"home_filter" = "Filter";
+"home_list_view" = "List view";
+"home_grid_view" = "Grid view";
+"home_sort_order" = "Sort order";
+"home_no_cryptocurrencies" = "No cryptocurrencies found";
+"home_adjust_filters" = "Try adjusting your filters";
+"home_error_title" = "Oops! Something went wrong";
+"home_retry" = "Retry";
+
+/* Common */
+"profile" = "Profile";
+"select_crypto" = "Select crypto";
+"cancel" = "Cancel";
+"back" = "Back";
+"search" = "Search";
+"clear" = "Clear";
+"remove" = "Remove";
+
+/* Filter & Sort Bottom Sheet */
+"filter_cryptocurrencies" = "Filter Cryptocurrencies";
+"sort_by" = "Sort by";
+"name" = "Name";
+"exchange_rate" = "Exchange Rate";
+"search_to_filter" = "Search to filter…";
+"apply_filter" = "Apply Filter (%d selected)";
+
+/* Crypto Selection Bottom Sheet */
+"select_cryptocurrency" = "Select Cryptocurrency";
+"search_crypto" = "Search crypto…";
+"no_results" = "No results";
+"try_different_search" = "Try a different search term";
+
+/* Splash Screen */
+"version" = "Version 1.0.0";

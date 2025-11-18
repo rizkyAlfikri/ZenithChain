@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZenithChain</string>
+
+    <!-- Settings Screen -->
+    <string name="settings">設定</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_theme_description">お好みのテーマを選択してください</string>
+    <string name="settings_language_description">お好みの言語を選択してください</string>
+
+    <!-- Theme Options -->
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_system">システムのデフォルト</string>
+
+    <!-- Language Options -->
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+
+    <!-- Home Screen -->
+    <string name="home_amount">金額</string>
+    <string name="home_amount_placeholder">0.00</string>
+    <string name="home_filter">フィルター</string>
+    <string name="home_list_view">リスト表示</string>
+    <string name="home_grid_view">グリッド表示</string>
+    <string name="home_sort_order">並び順</string>
+    <string name="home_no_cryptocurrencies">暗号通貨が見つかりません</string>
+    <string name="home_adjust_filters">フィルターを調整してみてください</string>
+    <string name="home_error_title">エラーが発生しました</string>
+    <string name="home_retry">再試行</string>
+
+    <!-- Common -->
+    <string name="profile">プロフィール</string>
+    <string name="select_crypto">暗号通貨を選択</string>
+    <string name="cancel">キャンセル</string>
+    <string name="back">戻る</string>
+    <string name="search">検索</string>
+    <string name="clear">クリア</string>
+    <string name="remove">削除</string>
+
+    <!-- Filter & Sort Bottom Sheet -->
+    <string name="filter_cryptocurrencies">暗号通貨をフィルター</string>
+    <string name="sort_by">並べ替え</string>
+    <string name="name">名前</string>
+    <string name="exchange_rate">為替レート</string>
+    <string name="search_to_filter">検索してフィルター…</string>
+    <string name="apply_filter">フィルターを適用（%d件選択中）</string>
+
+    <!-- Crypto Selection Bottom Sheet -->
+    <string name="select_cryptocurrency">暗号通貨を選択</string>
+    <string name="search_crypto">暗号通貨を検索…</string>
+    <string name="no_results">結果なし</string>
+    <string name="try_different_search">別の検索キーワードをお試しください</string>
+
+    <!-- Splash Screen -->
+    <string name="version">バージョン 1.0.0</string>
+</resources>

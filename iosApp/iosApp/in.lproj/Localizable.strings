@@ -1,0 +1,55 @@
+/* Settings */
+"settings" = "Pengaturan";
+"settings_appearance" = "Tampilan";
+"settings_language" = "Bahasa";
+"settings_theme" = "Tema";
+"settings_theme_description" = "Pilih tema yang Anda inginkan";
+"settings_language_description" = "Pilih bahasa yang Anda inginkan";
+
+/* Theme Options */
+"theme_light" = "Terang";
+"theme_dark" = "Gelap";
+"theme_system" = "Default Sistem";
+
+/* Language Options */
+"language_english" = "English";
+"language_indonesian" = "Bahasa Indonesia";
+"language_japanese" = "日本語";
+
+/* Home Screen */
+"home_amount" = "Jumlah";
+"home_amount_placeholder" = "0.00";
+"home_filter" = "Filter";
+"home_list_view" = "Tampilan daftar";
+"home_grid_view" = "Tampilan grid";
+"home_sort_order" = "Urutan sortir";
+"home_no_cryptocurrencies" = "Tidak ada cryptocurrency yang ditemukan";
+"home_adjust_filters" = "Coba sesuaikan filter Anda";
+"home_error_title" = "Ups! Ada yang salah";
+"home_retry" = "Coba Lagi";
+
+/* Common */
+"profile" = "Profil";
+"select_crypto" = "Pilih crypto";
+"cancel" = "Batal";
+"back" = "Kembali";
+"search" = "Cari";
+"clear" = "Hapus";
+"remove" = "Hapus";
+
+/* Filter & Sort Bottom Sheet */
+"filter_cryptocurrencies" = "Filter Cryptocurrency";
+"sort_by" = "Sortir berdasarkan";
+"name" = "Nama";
+"exchange_rate" = "Nilai Tukar";
+"search_to_filter" = "Cari untuk filter…";
+"apply_filter" = "Terapkan Filter (%d dipilih)";
+
+/* Crypto Selection Bottom Sheet */
+"select_cryptocurrency" = "Pilih Cryptocurrency";
+"search_crypto" = "Cari crypto…";
+"no_results" = "Tidak ada hasil";
+"try_different_search" = "Coba kata kunci pencarian yang berbeda";
+
+/* Splash Screen */
+"version" = "Versi 1.0.0";

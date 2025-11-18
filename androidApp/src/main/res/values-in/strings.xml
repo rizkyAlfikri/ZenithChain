@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZenithChain</string>
+
+    <!-- Settings Screen -->
+    <string name="settings">Pengaturan</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_description">Pilih tema yang Anda inginkan</string>
+    <string name="settings_language_description">Pilih bahasa yang Anda inginkan</string>
+
+    <!-- Theme Options -->
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_system">Ikuti Sistem</string>
+
+    <!-- Language Options -->
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+
+    <!-- Home Screen -->
+    <string name="home_amount">Jumlah</string>
+    <string name="home_amount_placeholder">0,00</string>
+    <string name="home_filter">Filter</string>
+    <string name="home_list_view">Tampilan daftar</string>
+    <string name="home_grid_view">Tampilan kotak</string>
+    <string name="home_sort_order">Urutan pengurutan</string>
+    <string name="home_no_cryptocurrencies">Tidak ada mata uang kripto ditemukan</string>
+    <string name="home_adjust_filters">Coba sesuaikan filter Anda</string>
+    <string name="home_error_title">Ups! Terjadi kesalahan</string>
+    <string name="home_retry">Coba Lagi</string>
+
+    <!-- Common -->
+    <string name="profile">Profil</string>
+    <string name="select_crypto">Pilih kripto</string>
+    <string name="cancel">Batal</string>
+    <string name="back">Kembali</string>
+    <string name="search">Cari</string>
+    <string name="clear">Hapus</string>
+    <string name="remove">Hapus</string>
+
+    <!-- Filter & Sort Bottom Sheet -->
+    <string name="filter_cryptocurrencies">Filter Mata Uang Kripto</string>
+    <string name="sort_by">Urutkan berdasarkan</string>
+    <string name="name">Nama</string>
+    <string name="exchange_rate">Nilai Tukar</string>
+    <string name="search_to_filter">Cari untuk memfilter…</string>
+    <string name="apply_filter">Terapkan Filter (%d dipilih)</string>
+
+    <!-- Crypto Selection Bottom Sheet -->
+    <string name="select_cryptocurrency">Pilih Mata Uang Kripto</string>
+    <string name="search_crypto">Cari kripto…</string>
+    <string name="no_results">Tidak ada hasil</string>
+    <string name="try_different_search">Coba kata kunci pencarian lain</string>
+
+    <!-- Splash Screen -->
+    <string name="version">Versi 1.0.0</string>
+</resources>

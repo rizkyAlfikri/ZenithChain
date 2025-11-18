@@ -1,0 +1,30 @@
+CREATE TABLE ExchangeRates (
+    currency_id TEXT PRIMARY KEY NOT NULL,
+    name TEXT NOT NULL,
+    unit TEXT NOT NULL,
+    value REAL NOT NULL,
+    type TEXT NOT NULL,
+    cached_at INTEGER NOT NULL
+);
+
+insertOrReplace:
+INSERT OR REPLACE INTO ExchangeRates(currency_id, name, unit, value, type, cached_at)
+VALUES (?, ?, ?, ?, ?, ?);
+
+selectAll:
+SELECT * FROM ExchangeRates;
+
+selectCryptoOnly:
+SELECT * FROM ExchangeRates WHERE type = 'crypto';
+
+selectByCurrencyId:
+SELECT * FROM ExchangeRates WHERE currency_id = ?;
+
+deleteAll:
+DELETE FROM ExchangeRates;
+
+getCachedTime:
+SELECT MIN(cached_at) FROM ExchangeRates;
+
+getCount:
+SELECT COUNT(*) FROM ExchangeRates;
