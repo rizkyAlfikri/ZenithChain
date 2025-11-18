@@ -6,6 +6,13 @@ A production-ready Kotlin Multiplatform Mobile (KMM) application demonstrating m
 
 ZenithChain is a cryptocurrency exchange rate application that provides real-time market data with robust offline capabilities. The project showcases **code sharing between Android and iOS platforms** while maintaining native UI experiences, demonstrating advanced mobile development techniques suitable for enterprise applications.
 
+<img width="301" height="649" alt="Screenshot 2025-11-18 at 7 18 54 PM" src="https://github.com/user-attachments/assets/43ca51b2-8002-4a58-bbbf-1ea88ca52da7" />
+<img width="301" height="649" alt="Screenshot 2025-11-18 at 7 18 49 PM" src="https://github.com/user-attachments/assets/9bcef24f-360b-4e07-90d7-5862bfc5c439" />
+<img width="301" height="649" alt="Screenshot 2025-11-18 at 7 20 13 PM" src="https://github.com/user-attachments/assets/f5e60ae6-db46-4e6c-aad9-c7ee4afd7ce7" />
+<img width="301" height="649" alt="Screenshot 2025-11-18 at 7 19 10 PM" src="https://github.com/user-attachments/assets/a6ee5fb5-db3e-4289-9ae7-03ef2246779e" />
+<img width="301" height="649" alt="Screenshot 2025-11-18 at 7 21 38 PM" src="https://github.com/user-attachments/assets/739614e0-0d58-4971-b891-fc77c8b3b772" />
+
+
 ## Why This Project Stands Out
 
 ### 1. **Modern Architecture**
