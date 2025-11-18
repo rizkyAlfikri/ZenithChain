@@ -283,18 +283,4 @@ open iosApp/iosApp.xcodeproj
 - [ ] Pull-to-refresh functionality
 - [ ] Advanced filtering and sorting
 
-## Contact
-
-**Rizky Rachmat Alfikri**
-
-For questions or collaboration opportunities, please reach out via [your contact method].
-
----
-
-## License
-
-[Specify your license here]
-
----
-
 **Note for Recruiters**: This project demonstrates production-ready mobile development skills including cross-platform architecture, clean code principles, modern Android/iOS development, and enterprise-level application design patterns.
